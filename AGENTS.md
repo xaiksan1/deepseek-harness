@@ -2,6 +2,16 @@
 
 DeepSeek Harness is an all-plugin Cordis agent harness. Read [docs/architecture.md](docs/architecture.md) before changing `packages/`; follow [docs/AGENTS.md](docs/AGENTS.md) for documentation.
 
+## Alexandria context overlay
+
+When `ALEXANDRIA_BOOK` is set, or when a task explicitly targets Alexandria,
+read [`ALEXANDRIA-HARNESS.md`](/home/ichigo/alexandria/alexandria-book/ALEXANDRIA-HARNESS.md)
+before acting. Treat it as a context and verification overlay, not as a
+replacement for this file, package-specific `AGENTS.md` files, security rules,
+or user instructions. Preserve this repository's source-plane, testing,
+documentation, and package-boundary rules when applying its Map/Territory/
+Hors-champ workflow, including its controlled auto-improvement loop.
+
 ## Pre-release stance: foundation over blast radius
 
 **Remove at the first tagged release.** Until then, prefer correct foundations to compatibility shims: rename or repackage freely and update every reference. Backends reject old on-disk formats. SQLite uses monotonic `SCHEMA_VERSION`; `dsh-session` keeps `SESSION_FORMAT_VERSION` at `0` with no compatibility promise.
